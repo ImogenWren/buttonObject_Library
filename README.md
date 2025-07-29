@@ -1,4 +1,5 @@
 # buttonObject_Library *(v1.0.0)*
+<- ARCHIVED, for any future updates see: [buttonObject_Library](https://github.com/ImogenWren/buttonObject_Library/) ->
 #### Built and maintained by [Imogen Heard](mailto:pangalactictech@gmail.com "Email me!") on behalf of [Pan Galactic Tech](https://PanGalacticTech.com)
 
 ## Features
